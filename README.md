@@ -10,7 +10,7 @@ javac com/example/*.java
 
 Ejecutar:
 
-java com.example.App
+java com.example.Main
 
 ## Contenido
 
